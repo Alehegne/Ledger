@@ -15,7 +15,7 @@
 
 ---
 
-## Executive Overview for Technical Recruiters & Architects
+## Executive Overview
 
 Ledger was engineered from the ground up to solve the critical problems of enterprise financial systems: preventing double-spending, eliminating money creation out of thin air, ensuring strict regulatory auditability (GAAP/IFRS compliance), and maintaining mathematical balance guarantees under high concurrent write loads.
 
@@ -277,19 +277,6 @@ The repository includes automated shell runners for reproducing the k6 load test
 
 ---
 
-## In-Depth Documentation Index
-
-For software engineers, architects, and hiring teams interested in deep-dive technical evaluations, the following specialized documentation is available in the [`docs/`](docs/) directory:
-
-- 📑 **[Comprehensive Engineering Investigation Report](docs/comprehensive-engineering-investigation.md):** 20-section architectural breakdown covering trade-offs, operational log evidence, failure modes, security assessments, and 10 technical interview Q&As.
-- 📐 **[C4 Architecture Models](docs/c4-architecture.md):** System context, container, component, and code diagrams.
-- 🗄️ **[Entity-Relationship Model & Database Design](docs/erd-and-database.md):** Complete schema documentation with DBML visualizer ([`docs/schema.dbml`](docs/schema.dbml)).
-- 🔄 **[State Machines & Lifecycle Flows](docs/state-machines-and-flows.md):** State transition specifications for journal entries, reversals, and organizations.
-- 📊 **[Empirical Load Testing Reports](docs/load-testing/):** Detailed reports for benchmarks 01 through 05 with timeseries charts and resource utilization logs.
-- ☸️ **[Kubernetes Adoption Research](docs/kubernetes-adoption-research.md):** Production readiness blueprint for horizontal pod autoscaling, CloudNativePG operator, and Helm deployment.
-- 🤖 **[Gemini AI Integration Research](docs/gemini-ai-integration-research.md):** Architectural research for human-in-the-loop AI journal drafting, real-time Kafka anomaly flagging, and structured OpenAPI JSON outputs.
-
----
 
 ## License
 
